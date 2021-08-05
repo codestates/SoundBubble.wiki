@@ -1,1 +1,2 @@
+# [🖥 System Architecture](https://miro.com/welcomeonboard/bk00TmFBVXprZVFQZG9CcHpBc21GeHluOEpPTEhqY0oyb0Z5UEs2YmtNYTJ0MVRCaHZXamNTUlUzck56Wmo3NXwzMDc0NDU3MzYxNjI3NjgwMjM1)
 ![스크린샷 2021-08-05 오후 4 31 34](https://user-images.githubusercontent.com/68345069/128310195-bad9aab1-4876-49de-963f-696137bdd08c.png)
