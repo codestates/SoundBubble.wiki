@@ -8,24 +8,24 @@
 **POST** /users/login     --> 유저 정보까지 응답
 
 ### 메인 페이지
-**아트(작품) 업로드**\
+**버블(작품) 업로드**\
 **POST** /main/upload
 
 ### 팔레트 페이지
-**팔레트 조회**\
+**모든 버블 조회**\
 **GET** /palette
 
-### 팔레트 상세 페이지
-**팔레트 상세 조회**\
+### 버블 상세 페이지
+**버블 상세 조회**\
 **GET** /palette/:id
 
-**팔레트 댓글 조회**\
+**버블 댓글 조회**\
 **GET** /palette/:id/comments
 
-**팔레트 댓글 입력**\
+**버블 댓글 입력**\
 **POST** /palette/:id/comments
 
-**팔레트 댓글 삭제**\
+**버블 댓글 삭제**\
 **DELETE** /palette/:id/comments
 
 ### 마이 페이지
@@ -35,5 +35,5 @@
 **비밀번호 변경**\
 **PATCH/** mypage/password
 
-**자기가 작성한 팔레트 조회**\
+**자기가 작성한 버블 조회**\
 **GET/** mypage/palette
