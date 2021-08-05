@@ -10,4 +10,4 @@
 당신만의 소리를 세상에 하나뿐인 색으로 표현해보세요!
 
 ### 예시 이미지
-![image](https://user-images.githubusercontent.com/68345069/128319600-2a8904a4-e584-44ac-8c30-21b12b15351b.png)
+<code><img height="500" src="https://user-images.githubusercontent.com/68345069/128319600-2a8904a4-e584-44ac-8c30-21b12b15351b.png"></code>
