@@ -13,20 +13,20 @@
 
 ### 팔레트 페이지
 **모든 버블 조회**\
-**GET** /palette
+**GET** /bubble
 
 ### 버블 상세 페이지
 **버블 상세 조회**\
-**GET** /palette/:id
+**GET** /bubble/:id
 
 **버블 댓글 조회**\
-**GET** /palette/:id/comments
+**GET** /bubble/:id/comments
 
 **버블 댓글 입력**\
-**POST** /palette/:id/comments
+**POST** /bubble/:id/comments
 
 **버블 댓글 삭제**\
-**DELETE** /palette/:id/comments
+**DELETE** /bubble/:id/comments
 
 ### 마이 페이지
 **닉네임 변경**\
@@ -36,4 +36,4 @@
 **PATCH/** mypage/password
 
 **자기가 작성한 버블 조회**\
-**GET/** mypage/palette
+**GET/** mypage/bubble
