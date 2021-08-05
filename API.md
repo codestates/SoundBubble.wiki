@@ -30,10 +30,10 @@
 
 ### 마이 페이지
 **닉네임 변경**\
-**PATCH/** mypage/nickname
+**PATCH/** /mypage/nickname
 
 **비밀번호 변경**\
-**PATCH/** mypage/password
+**PATCH/** /mypage/password
 
 **자기가 작성한 버블 조회**\
-**GET/** mypage/bubble
+**GET/** /mypage/bubble
