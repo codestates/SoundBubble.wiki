@@ -1,4 +1,4 @@
-# SoundBubble API
+# [📚 Gitbook](https://soundbubble.gitbook.io/soundbubbl/) 보러가기
 
 ### 회원가입, 로그인
 **회원가입**\
