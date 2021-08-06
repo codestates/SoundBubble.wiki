@@ -1,14 +1,17 @@
-### Rule
-
-- **회의시간은 16:00 1번만!**
+## Rule
+### 생활 관련
 - 50분마다 스트레칭하기 (ex. 0950, 1050 ...)
 - 너무 집중이 안될때는 꼭 얘기하고 쉬기 (남 눈치 보지 않기)
 - 주말 이틀동안 편하게 있기
     - 월요일날 컨디션에 무리없게 놀기
-- 식사시간은 1시간, 휴식시간은 10분
-- **다리꼬기 금지**
+- **다리꼬기 금지** -> 올바른 자세를 유지하기
+
+### 프로젝트 관련
+- **특별한 일이 없으면 회의시간은 16:00 1번만!**
 - Feature 브랜치 꼭 생성해서 하기 (제발)
 - 매일 Dev-Log 기록하도록 **노력** 하기
+- 의견 충돌 시 팀장이 판단하여 중재하는 방향으로 가기. (서로서로 배려하기)
+- 작업하다 문제 생기면 언제든 팀원한테 도움 요청하기. (이슈카드 생성)
 
 ### 컴포넌트 이름 : PascalCase
 
@@ -31,10 +34,10 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
 },
 "[html]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
 },
 "[css]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
 },
 "prettier.semi": true,
 "prettier.singleQuote": false,
