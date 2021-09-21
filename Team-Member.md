@@ -1,23 +1,111 @@
 ### 김정빈
-**Position :** Front-End (팀장)
-- Task1
-- Task2
-- Task3
+- Role : 팀장
+- Position : Front-end
+- Stack : `TypeScript` `React` `Redux` `Styled-Component`
+- Works
+    - **SR (공동 작업)**
+        - 팀의 전체 스케줄 관리 및 팀원간 업무 분배
+        - 팀 노션 제작 및 관리 작업
+        - 프로젝트 깃허브 관리
+    - Redux 구축
+        - Typescript - Redux 초기 설정
+        - redux-persist를 이용한 State 관리
+    - [Client] 로그인 페이지 및 회원가입 기능 구현
+        - Axios 요청을 통해 서버와 연결
+    - 메인 페이지 기능 구현
+        - 원하는 색상으로 버블의 배경을 변경 가능
+        - 피아노 / 마이크 / 업로드 메뉴바 구현
+        - 메인 - 마이크 페이지
+            - Web Audio API와 Pitchy 라이브러리를 활용해,  입력된 목소리를 Hz값으로 변환
+            - 사운드의 Hz 변화값에 따른 다양한 컬러 매핑
+            - 목소리 입력 민감도 조절 기능 구현
+    - 버블 업로드 및 소셜 공유기능 구현
+        - 생성한 버블을 다운로드받고, 팔레트 페이지에 업로드 가능
+        - 생성된 버블을 카카오톡으로 공유 가능
+    - 팔레트 페이지 디자인 및 구현
+        - 마우스 움직임에 따라, 배치된 버블들의 랜덤한 움직임 구현
 
 ### 정제윤
-**Position :** Front-End
-- Task1
-- Task2
-- Task3
+- Role : Team Member
+- Position :  Front-end
+- Stack :`TypeScript`, `React`, `React-Hooks`,`React-Router-Dom`, `axios`, `CSS`, `Styled-Component`
+- Works
+    - SR (공동 작업)
+        - 아이디어 선정 및 선정된 아이템에 대한 개발 컨셉 설정
+        - Figma를 이용한 초기 WireFrame 작성
+        - Miro를 이용한 Flow chart 작성
+    - 랜딩 페이지 (서비스 소개)
+        - useCallback을 이용한 스크롤 구현
+        - 피아노 체험 기능 구현
+        - CSS 및 애니메이션 적용
+        - 반응형 CSS
+    - 사운드 버블의 상세페이지
+        - 버블 사운드 재생 기능 구현
+        - 댓글 등록, 삭제, 조회 기능 구현
+        - CSS 및 애니메이션 적용
+        - 반응형 CSS
+    - 마이 페이지
+        - 회원 정보 수정 기능
+        - 마이팔레트(내가 작성한 버블을 보여주는 기능)
+        - 웹 및 반응형 CSS
+    - 메인 페이지
+        - 피아노 건반을 클릭하면 캔버스에 원이 나타나는 기능 구현
+    - Footer 제작
 
 ### 오다경
-**Position :** Full-Stack (Back-End -> Front-End)
-- Task1
-- Task2
-- Task3
+- Role : Team Member
+- Position : Full Stack
+- Stack : `TypeScript`, `axios`,`Express`,`CSS`,`Node.js`,`React`
+- Works
+    - **SR (공동 작업)**
+        - 아이디어 선정 및 선정된 아이템에 대한 개발 컨셉 설정
+        - Figma를 이용한 초기 WireFrame 작성
+        - Miro를 이용한 Flow chart 작성
+    - 로그인 기능 구현
+        - 로그인 컨트롤러 작성
+        - 네이버 아이디로 로그인을 이용한 OAuth 로그인 및 회원가입 구현
+    - 메인 페이지 반응형 구현
+        - 메인페이지-마이크 반응형 및 css 수정
+        - 메인페이지-피아노 반응형 및 css 수정
+    - 에러 페이지 구현
+        - keyframes 이용 css 구현
+    - 반응형 네비게이션바 구현
+        - 네비게이션 바의 메뉴 햄버거 바로 구현
+        - 로그인한 유저의 프로필과 닉네임을 보이게 함
+    - 회원가입 페이지 및 로그인 페이지
+        - 이미지 및 css 수정
+    - 전반적인 디자인
+        - 전체 페이지 폰트 적용
+        - 로고 및 이미지 생성
 
 ### 김재우
-**Position :** Full-Stack (Back-End -> Front-End)
-- Task1
-- Task2
-- Task3
+- Role : Team Member
+- Position : Full Stack
+- Stack : `TypeScript`, `Node.js`, `Express`, `MySQL`, `TypeORM`, `Redis`, `React`, `Redux`
+- Works :
+    - SR (공동 작업)
+        - 아이디어 선정 및 선정된 아이템에 대한 개발 컨셉 설정
+        - Figma를 이용한 초기 WireFrame 작성
+        - Miro를 이용한 Flow chart 작성
+    - Express 서버 구축
+        - 서버 기본 설정, 미들웨어 등록, 라우터와 컨트롤러 분리
+    - DB 스키마 설계 및 구축
+        - TypeORM entitiy 작성
+        - MySQL RDS 생성 및 연결
+    - 서버 컨트롤러 구현
+        - 버블 업로드 API 구현
+            - 클라이언트에서 버블 사운드, 이미지를 File 객체로 서버에 전송
+            - 서버에서 multer-S3를 이용해 S3에 저장
+            - Lambda를 이용한 섬네일 생성
+        - 버블 조회, 삭제, 댓글 등록 등의 나머지 API 구현
+        - 구글 소셜 로그인 구현
+    - 사용자 인증 미들웨어 구현
+        - JSON Web Token, 쿠키를 이용한 사용자 인증
+        - Redis에 토큰 화이트, 블랙 리스트를 생성하여 보안 강화
+    - AWS 배포
+        - S3, EC2로 클라이언트, 서버 배포
+        - 도메인을 등록하여 HTTPS 적용
+    - 가이드 모달 구현
+        - 캐러셀 슬라이드 기능 및 레이아웃 구현
+    - Redux 리팩토링
+        - 초기 상태 값 구조 재정의, 액션과 액션 생성 함수의 타입 정의를 통한 타입 유추 설정
